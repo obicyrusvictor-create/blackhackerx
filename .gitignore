@@ -1,0 +1,34 @@
+# --- campaign artefacts (never commit these) ---
+camp/
+camp_*/
+campaign/
+campaign_*/
+users.txt
+users_*.txt
+links.csv
+lures/
+payload/
+logs/
+events.jsonl
+credentials.jsonl
+campaign.json
+
+# --- secrets / token signing key ---
+*.secret
+.phishlink_rt01.secret
+.env
+.env.*
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# --- editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
